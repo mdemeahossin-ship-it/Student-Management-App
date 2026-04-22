@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- PDF Categories -->
+    <string-array name="categories">
+        <item>Bangla</item>
+        <item>English</item>
+        <item>mathematics</item>
+        <item>history</item>
+        <item>Islam</item>
+        <item>Arts</item>
+        <item>science</item>
+        <item>Others</item>
+    </string-array>
+
+</resources>

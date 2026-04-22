@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#DCD1D1"
+    tools:context=".Admim_Notes_Fragment">
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefreshLayout"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="@dimen/_10sdp"
+        >
+
+
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            >
+
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+
+
+
+                <com.google.android.material.appbar.MaterialToolbar
+                    android:id="@+id/toolbar"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_45sdp"
+                    android:background="#057CE0"
+                    app:layout_anchorGravity="center"
+                    app:navigationIcon="@drawable/arrow"
+                    app:navigationIconTint="@color/white"
+                    app:title="Notes"
+                    app:titleMarginStart="@dimen/_80sdp"
+                    app:titleTextColor="@color/white"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:layout_marginBottom="@dimen/_10sdp"
+
+                    />
+
+
+
+            <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_220sdp"
+        android:clickable="false"
+        android:foreground="?attr/selectableItemBackground"
+        app:cardCornerRadius="6dp"
+        app:cardElevation="8dp"
+        app:strokeWidth="2dp"
+        android:layout_margin="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+
+            >
+
+
+
+
+    <EditText
+        android:id="@+id/etTitle"
+        android:hint="Enter PDF Title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/btnRead"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_30sdp"
+        android:clickable="true"
+        android:foreground="?attr/selectableItemBackground"
+        app:cardCornerRadius="3dp"
+        app:cardElevation="8dp"
+        app:strokeWidth="2dp"
+        android:layout_margin="@dimen/_5sdp"
+        android:layout_marginTop="@dimen/_5sdp"
+        >
+
+    <Spinner
+        android:id="@+id/spCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:entries="@array/categories"/>
+
+    </com.google.android.material.card.MaterialCardView>
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:layout_margin="@dimen/_10sdp"
+    android:weightSum="2"
+    >
+    <Button
+        android:id="@+id/btnChoose"
+        android:text="Upload PDF"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cornerRadius="5dp"
+        android:layout_weight="1"
+        android:layout_margin="@dimen/_5sdp"
+        android:backgroundTint="#F09916"
+
+        />
+
+    <Button
+        android:id="@+id/btnUpload"
+        android:text="Save PDF"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cornerRadius="5dp"
+        android:layout_weight="1"
+        android:layout_margin="@dimen/_5sdp"
+        android:backgroundTint="#057CE0"
+
+        />
+
+
+
+</LinearLayout>
+            <Button
+                android:id="@+id/btn_PDF_All_View"
+                android:text="PDF All View"
+                android:layout_width="@dimen/_210sdp"
+                android:layout_height="wrap_content"
+                app:cornerRadius="5dp"
+                android:layout_margin="@dimen/_5sdp"
+                android:backgroundTint="#057CE0"
+                android:layout_gravity="center"
+
+                />
+
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+        </ScrollView>
+
+            </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
